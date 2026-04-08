@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan · Ealain Studio Kreatif</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    .transition-smooth { transition: all 0.25s ease-in-out; }
+    .hover-lift:hover { transform: translateY(-6px); box-shadow: 0 25px 30px -12px rgba(0, 0, 0, 0.1); }
+    .bg-grid { background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- ========== HEADER ========== -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <div class="flex items-center gap-1">
+          <a href="index.html" class="text-2xl font-bold tracking-tight text-gray-900">Ealain</a>
+          <span class="w-1.5 h-1.5 bg-indigo-600 rounded-full mt-1"></span>
+        </div>
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="index.html" class="text-gray-700 hover:text-indigo-600 transition-smooth">Beranda</a>
+          <a href="layanan.html" class="text-indigo-600 font-semibold transition-smooth">Layanan</a>
+          <a href="portofolio.html" class="text-gray-700 hover:text-indigo-600 transition-smooth">Portofolio</a>
+          <a href="tentang.html" class="text-gray-700 hover:text-indigo-600 transition-smooth">Tentang</a>
+          <a href="kontak.html" class="text-gray-700 hover:text-indigo-600 transition-smooth">Kontak</a>
+        </nav>
+        <button class="md:hidden p-2 rounded-lg hover:bg-gray-100">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="hidden md:block">
+          <a href="https://wa.me/6283830517955?text=Halo%20Ealain%2C%20mau%20tanya%20soal%20paket%20layanan" target="_blank" 
+             class="bg-gray-900 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-smooth shadow-sm shadow-gray-900/10">
+            Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="bg-grid">
+    <!-- Hero Section Layanan -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="text-indigo-600 font-semibold text-sm tracking-wider uppercase bg-indigo-50 px-4 py-1.5 rounded-full">Layanan Kami</span>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 mt-6 leading-tight">
+          Solusi digital lengkap <br/>untuk <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-700 to-purple-700">brand modern</span>
+        </h1>
+        <p class="text-xl text-gray-500 mt-6 leading-relaxed">
+          Dari konsep strategis hingga eksekusi teknis. Kami membantu Anda membangun kehadiran digital yang kuat melalui website, aplikasi, dan identitas visual yang tak terlupakan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Daftar Layanan Utama -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 pb-20">
+      <div class="space-y-20">
+        
+        <!-- 1. Website & Development -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="w-16 h-16 bg-indigo-50 rounded-2xl flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="1.8"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/><path d="M8 3v3"/><path d="M16 3v3"/></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Web Development</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+              Website bukan sekadar halaman, tapi aset digital 24/7. Kami membangun website yang cepat, aman, dan dioptimasi untuk konversi.
+            </p>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-center gap-3"><span class="text-indigo-600 text-xl">✓</span> Company Profile & Landing Page</li>
+              <li class="flex items-center gap-3"><span class="text-indigo-600 text-xl">✓</span> Website Toko Online (E-Commerce)</li>
+              <li class="flex items-center gap-3"><span class="text-indigo-600 text-xl">✓</span> Sistem Informasi & Dashboard Admin</li>
+              <li class="flex items-center gap-3"><span class="text-indigo-600 text-xl">✓</span> Optimasi SEO & Performa</li>
+            </ul>
+            <a href="#" class="inline-block mt-8 font-semibold text-indigo-600 hover:text-indigo-800">Diskusikan project web →</a>
+          </div>
+          <div class="bg-gray-100 rounded-3xl p-6 shadow-inner">
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=800&auto=format&fit=crop" alt="Web Development" class="rounded-2xl w-full h-80 object-cover shadow-lg">
+          </div>
+        </div>
+
+        <!-- 2. Aplikasi Mobile & Web App -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1 bg-gray-100 rounded-3xl p-6 shadow-inner">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&auto=format&fit=crop" alt="Mobile App Development" class="rounded-2xl w-full h-80 object-cover shadow-lg">
+          </div>
+          <div class="order-1 md:order-2">
+            <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#9333ea" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Aplikasi Mobile & Web App</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+              Wujudkan ide aplikasi Anda menjadi produk digital yang scalable dan user-friendly. Kami menggunakan teknologi modern (React Native, Flutter, Laravel).
+            </p>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-center gap-3"><span class="text-purple-600 text-xl">✓</span> Aplikasi Android & iOS (Cross-Platform)</li>
+              <li class="flex items-center gap-3"><span class="text-purple-600 text-xl">✓</span> Progressive Web App (PWA)</li>
+              <li class="flex items-center gap-3"><span class="text-purple-600 text-xl">✓</span> Sistem ERP & CRM Kustom</li>
+              <li class="flex items-center gap-3"><span class="text-purple-600 text-xl">✓</span> Integrasi API & Payment Gateway</li>
+            </ul>
+            <a href="#" class="inline-block mt-8 font-semibold text-purple-600 hover:text-purple-800">Mulai project aplikasi →</a>
+          </div>
+        </div>
+
+        <!-- 3. UI/UX Design & Branding -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="w-16 h-16 bg-amber-50 rounded-2xl flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">UI/UX Design & Branding</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+              Tampilan pertama menentukan segalanya. Kami merancang pengalaman digital yang intuitif dan identitas visual yang kuat.
+            </p>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-center gap-3"><span class="text-amber-600 text-xl">✓</span> Riset UX & Wireframing</li>
+              <li class="flex items-center gap-3"><span class="text-amber-600 text-xl">✓</span> Desain UI Modern (Figma)</li>
+              <li class="flex items-center gap-3"><span class="text-amber-600 text-xl">✓</span> Logo & Brand Guidelines</li>
+              <li class="flex items-center gap-3"><span class="text-amber-600 text-xl">✓</span> Ilustrasi & Aset Visual Kustom</li>
+            </ul>
+            <a href="#" class="inline-block mt-8 font-semibold text-amber-600 hover:text-amber-800">Lihat portofolio desain →</a>
+          </div>
+          <div class="bg-gray-100 rounded-3xl p-6 shadow-inner">
+            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&auto=format&fit=crop" alt="UI UX Design" class="rounded-2xl w-full h-80 object-cover shadow-lg">
+          </div>
+        </div>
+
+        <!-- 4. Maintenance & Optimasi -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1 bg-gray-100 rounded-3xl p-6 shadow-inner">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop" alt="Maintenance" class="rounded-2xl w-full h-80 object-cover shadow-lg">
+          </div>
+          <div class="order-1 md:order-2">
+            <div class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.8"><path d="M2 3h6a4 4 0 0 1 4 4v14"/><path d="M22 3h-6a4 4 0 0 0-4 4v14"/></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Maintenance & Dukungan</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+              Pastikan bisnis digital Anda berjalan lancar tanpa hambatan teknis. Kami siap menjadi tim IT pendukung Anda.
+            </p>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-center gap-3"><span class="text-emerald-600 text-xl">✓</span> Update Keamanan & Patch Rutin</li>
+              <li class="flex items-center gap-3"><span class="text-emerald-600 text-xl">✓</span> Backup & Restore Data</li>
+              <li class="flex items-center gap-3"><span class="text-emerald-600 text-xl">✓</span> Optimasi Kecepatan Server</li>
+              <li class="flex items-center gap-3"><span class="text-emerald-600 text-xl">✓</span> Revisi Konten & Fitur Minor</li>
+            </ul>
+            <a href="#" class="inline-block mt-8 font-semibold text-emerald-600 hover:text-emerald-800">Konsultasi perawatan web →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paket Harga -->
+    <section class="bg-gray-50 border-y border-gray-200 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-900">Investasi Digital Anda</h2>
+          <p class="text-gray-500 mt-3">Pilih paket yang sesuai dengan skala bisnis. Harga dapat disesuaikan dengan kebutuhan spesifik.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <!-- Basic -->
+          <div class="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm hover-lift transition-smooth">
+            <h3 class="text-xl font-bold">Website Profesional</h3>
+            <p class="text-gray-500 text-sm mt-2">Company Profile / Landing Page</p>
+            <div class="mt-4 text-3xl font-bold text-gray-900">Rp 3.5jt <span class="text-sm font-normal text-gray-400">/ mulai</span></div>
+            <ul class="mt-6 space-y-2 text-sm text-gray-600">
+              <li class="flex gap-2"><span>✓</span> Desain Modern Responsif</li>
+              <li class="flex gap-2"><span>✓</span> 5 Halaman Kustom</li>
+              <li class="flex gap-2"><span>✓</span> Optimasi SEO Dasar</li>
+              <li class="flex gap-2"><span>✓</span> Gratis Domain & Hosting 1 Th</li>
+            </ul>
+            <a href="#" class="block mt-8 text-center bg-white border border-gray-300 hover:bg-gray-50 text-gray-800 font-semibold py-3 rounded-xl transition">Pilih Paket</a>
+          </div>
+          <!-- Business (Popular) -->
+          <div class="bg-gray-900 p-8 rounded-2xl shadow-xl scale-105 border-2 border-indigo-500 text-white relative">
+            <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">POPULER</span>
+            <h3 class="text-xl font-bold">Toko Online / Aplikasi</h3>
+            <p class="text-indigo-200 text-sm mt-2">E-Commerce atau Web App Dasar</p>
+            <div class="mt-4 text-3xl font-bold text-white">Rp 8.5jt <span class="text-sm font-normal text-indigo-300">/ mulai</span></div>
+            <ul class="mt-6 space-y-2 text-sm text-gray-300">
+              <li class="flex gap-2"><span>✓</span> Semua fitur Basic</li>
+              <li class="flex gap-2"><span>✓</span> Sistem Manajemen Produk</li>
+              <li class="flex gap-2"><span>✓</span> Integrasi Pembayaran</li>
+              <li class="flex gap-2"><span>✓</span> Panel Admin Dashboard</li>
+            </ul>
+            <a href="#" class="block mt-8 text-center bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl transition">Konsultasi Sekarang</a>
+          </div>
+          <!-- Custom -->
+          <div class="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm hover-lift transition-smooth">
+            <h3 class="text-xl font-bold">Custom Development</h3>
+            <p class="text-gray-500 text-sm mt-2">Aplikasi Kompleks / ERP</p>
+            <div class="mt-4 text-3xl font-bold text-gray-900">Custom <span class="text-sm font-normal text-gray-400"></span></div>
+            <ul class="mt-6 space-y-2 text-sm text-gray-600">
+              <li class="flex gap-2"><span>✓</span> Analisis Kebutuhan</li>
+              <li class="flex gap-2"><span>✓</span> Arsitektur Skala Besar</li>
+              <li class="flex gap-2"><span>✓</span> Dedicated Project Manager</li>
+              <li class="flex gap-2"><span>✓</span> Jaminan Garansi</li>
+            </ul>
+            <a href="#" class="block mt-8 text-center bg-white border border-gray-300 hover:bg-gray-50 text-gray-800 font-semibold py-3 rounded-xl transition">Hubungi Tim</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / Proses Kerja -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-20">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Bagaimana kami bekerja?</h3>
+          <div class="space-y-4">
+            <div class="flex gap-4"><div class="w-8 h-8 bg-indigo-100 text-indigo-700 rounded-full flex items-center justify-center font-bold">1</div><div><h4 class="font-semibold">Konsultasi & Riset</h4><p class="text-gray-500 text-sm">Kami memahami tujuan bisnis dan kebutuhan teknis Anda.</p></div></div>
+            <div class="flex gap-4"><div class="w-8 h-8 bg-indigo-100 text-indigo-700 rounded-full flex items-center justify-center font-bold">2</div><div><h4 class="font-semibold">Desain & Prototyping</h4><p class="text-gray-500 text-sm">Visualisasi ide ke dalam wireframe dan mockup interaktif.</p></div></div>
+            <div class="flex gap-4"><div class="w-8 h-8 bg-indigo-100 text-indigo-700 rounded-full flex items-center justify-center font-bold">3</div><div><h4 class="font-semibold">Pengembangan & Uji Coba</h4><p class="text-gray-500 text-sm">Coding rapi, testing ketat, dan preview sebelum launch.</p></div></div>
+            <div class="flex gap-4"><div class="w-8 h-8 bg-indigo-100 text-indigo-700 rounded-full flex items-center justify-center font-bold">4</div><div><h4 class="font-semibold">Peluncuran & Dukungan</h4><p class="text-gray-500 text-sm">Go-live lancar, plus panduan dan maintenance berkala.</p></div></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Pertanyaan Umum</h3>
+          <div class="space-y-2">
+            <details class="group border-b border-gray-200 pb-4">
+              <summary class="font-medium cursor-pointer list-none flex justify-between items-center">Berapa lama proses pembuatan website? <span class="text-indigo-600 group-open:rotate-180 transition">▼</span></summary>
+              <p class="text-gray-500 text-sm mt-3">Umumnya 7-21 hari kerja, tergantung kompleksitas dan kecepatan feedback konten.</p>
+            </details>
+            <details class="group border-b border-gray-200 pb-4">
+              <summary class="font-medium cursor-pointer list-none flex justify-between items-center">Apakah bisa request revisi? <span class="text-indigo-600 group-open:rotate-180 transition">▼</span></summary>
+              <p class="text-gray-500 text-sm mt-3">Tentu. Setiap paket sudah termasuk sesi revisi untuk memastikan kepuasan Anda.</p>
+            </details>
+            <details class="group border-b border-gray-200 pb-4">
+              <summary class="font-medium cursor-pointer list-none flex justify-between items-center">Apakah Ealain menerima project aplikasi mobile? <span class="text-indigo-600 group-open:rotate-180 transition">▼</span></summary>
+              <p class="text-gray-500 text-sm mt-3">Ya, kami memiliki tim khusus untuk pengembangan aplikasi iOS dan Android.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Bawah -->
+    <div class="text-center pb-24">
+      <a href="https://wa.me/6283830517955?text=Halo%20Ealain%2C%20saya%20tertarik%20dengan%20layanan%20digital%20Anda" target="_blank" class="inline-flex items-center gap-2 bg-gray-900 hover:bg-indigo-800 text-white font-semibold px-10 py-5 rounded-2xl shadow-xl transition text-lg">
+        Mulai Project Impianmu Sekarang 
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-white border-t border-gray-100 py-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-wrap justify-between items-center gap-4">
+      <p class="text-gray-500 text-sm">© 2026 Ealain — Studio Kreatif Digital.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="text-gray-600 hover:text-gray-900">Instagram</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">LinkedIn</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
